@@ -1,0 +1,52 @@
+{
+  "name": "rahyana-ai-api-typescript-examples",
+  "version": "1.0.0",
+  "description": "TypeScript examples for Rahyana AI API - Complete developer toolkit with type safety",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx index.ts",
+    "start": "node dist/index.js",
+    "test": "tsx test-all-examples.ts",
+    "test:individual": "tsx",
+    "clean": "rm -rf dist",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "rahyana",
+    "ai",
+    "api",
+    "typescript",
+    "openai",
+    "gpt-5",
+    "gpt-4o",
+    "chat-completions",
+    "ai-development",
+    "machine-learning",
+    "typescript-examples",
+    "ai-toolkit",
+    "developer-tools"
+  ],
+  "author": "Rahyana Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0",
+    "mime-types": "^2.1.35"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/mime-types": "^2.1.4",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
